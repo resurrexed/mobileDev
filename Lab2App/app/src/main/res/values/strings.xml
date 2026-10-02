@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Lab2App</string>
+
+    <!-- Welcome -->
+    <string name="welcome_title">Добро пожаловать</string>
+    <string name="hint_login">Логин</string>
+    <string name="hint_password">Пароль</string>
+    <string name="btn_login">Вход</string>
+    <string name="btn_register">Регистрация</string>
+    <string name="btn_exit">Выход</string>
+
+    <!-- Menu -->
+    <string name="menu_title">Главное меню</string>
+    <string name="btn_start">Старт</string>
+    <string name="btn_profile">Профиль</string>
+    <string name="btn_settings">Настройки</string>
+    <string name="btn_report">Сообщить о проблеме</string>
+
+    <!-- Registration -->
+    <string name="reg_title">Регистрация</string>
+    <string name="hint_name">Имя</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_phone">Телефон</string>
+    <string name="btn_save">Сохранить</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Профиль пользователя</string>
+    <string name="label_name">Имя:</string>
+    <string name="label_email">Email:</string>
+    <string name="label_phone">Телефон:</string>
+    <string name="btn_menu">В меню</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Настройки</string>
+    <string name="theme_switch">Темная тема</string>
+</resources>
