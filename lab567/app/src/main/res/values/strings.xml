@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Lab567</string>
+    <string name="welcome_title">Добро пожаловать</string>
+    <string name="login_hint">Логин</string>
+    <string name="password_hint">Пароль</string>
+    <string name="full_name_hint">ФИО</string>
+    <string name="birth_date_hint">Дата рождения (ДД.ММ.ГГГГ)</string>
+    <string name="gender_label">Пол:</string>
+    <string name="gender_male">М</string>
+    <string name="gender_female">Ж</string>
+    <string name="btn_login">Вход</string>
+    <string name="btn_register">Регистрация</string>
+    <string name="btn_exit">Выход</string>
+    <string name="btn_start">Старт</string>
+    <string name="btn_profile">Профиль</string>
+    <string name="btn_settings">Настройки</string>
+    <string name="btn_admin">Администрирование</string>
+    <string name="btn_report">Сообщить о проблеме</string>
+    <string name="btn_back">Назад</string>
+    <string name="btn_take_photo">Сделать фото камерой</string>
+    <string name="btn_make_admin">Сделать администратором</string>
+    <string name="settings_dark_theme">Тёмная тема (День / Ночь)</string>
+    <string name="settings_db_delay">Имитация задержки БД (ЛР 6)</string>
+</resources>

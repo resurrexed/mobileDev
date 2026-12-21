@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Lab3App</string>
+
+    <!-- Hello -->
+    <string name="hello_text">Hello!</string>
+    <string name="btn_press">Нажми!</string>
+    <string name="btn_pressed">НАЖАТО!</string>
+
+    <!-- Registration -->
+    <string name="reg_title">Регистрация</string>
+    <string name="hint_login">Логин</string>
+    <string name="hint_password">Пароль</string>
+    <string name="hint_fio">ФИО</string>
+    <string name="hint_birthdate">Дата рождения</string>
+    <string name="label_gender">Пол</string>
+    <string name="gender_male">М</string>
+    <string name="gender_female">Ж</string>
+    <string name="btn_choose_avatar">Выбрать аватар</string>
+    <string name="btn_register">Зарегистрироваться</string>
+    <string name="desc_avatar">Аватар пользователя</string>
+
+    <!-- User list -->
+    <string name="btn_add">Добавить!</string>
+</resources>
